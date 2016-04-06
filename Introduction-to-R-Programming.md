@@ -1,4 +1,3 @@
-## Introduction to R Programming
 ### Week 2
 The following R scripts are from week 2 of the course Introduction to R Programming.
 
@@ -36,11 +35,11 @@ The following R script is from week 3 of the course Introduction to R Programmin
 
 This script has two functions. They are described in detail below.
 
-1. makeCacheMatrix: this function creates a special "matrix", which is really a matrix containing a function to:
+* makeCacheMatrix: this function creates a special "matrix", which is really a matrix containing a function to:
 
-* set the value of the matrix
-* get the value of the matrix
-* set the value of the inverse matrix
-* get the value of the inverse matrix
+1. set the value of the matrix
+2. get the value of the matrix
+3. set the value of the inverse matrix
+4. get the value of the inverse matrix
 
-2. cacheSolve: this function solves for the inverse of the special "matrix" created with the above function.
+* cacheSolve: this function solves for the inverse of the special "matrix" created with the above function.
